@@ -21,7 +21,3 @@ Applicants are classified into **Low, Medium, and High risk** based on predicted
 
 ## Tools
 Python, Pandas, Scikit-learn, Matplotlib, Seaborn
-
-## Run
-```bash
-python app.py
